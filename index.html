@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Свет внутри</title>
+    <style>
+        body {
+            background-color: #c0c0c0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #333333; color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .image-layout {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .image-layout img {
+            object-fit: contain;
+        }
+        .side {
+            height: 100px;
+        }
+        .center {
+            height: 150px;
+        }
+        video {
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 720px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>Главная</div>
+        <div>Мультфильмы</div>
+        <div>О проекте</div>
+    </header>
+    <div class="container">
+        <h1>Свет внутри</h1>
+        <p>Анимационная история о лампе, которая боится темноты. Луна помогает ей поверить в себя.</p>
+        <div class="image-layout">
+            <img style='border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s;' src="images/plant.png" alt="растение" class="side">
+            <img style='border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s;' src="images/moon.png" alt="луна" class="center">
+            <img style='border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s;' src="images/lamp.png" alt="лампа" class="center">
+            <img style='border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s;' src="images/shine.png" alt="сияние" class="side">
+        </div>
+        <h2>Посмотрите видео ниже</h2>
+        <video controls>
+            <source src="video.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+        <p style='margin-top: 10px; font-size: 14px; color: #555;'>Нажмите ▶, чтобы посмотреть.</p>
+    </div>
+
+    <footer style="background-color: #333333; color: white; padding: 20px; text-align: center; margin-top: 40px;">
+        © 2024 Свет внутри — Проект по веб-дизайну
+    </footer>
+</body>
+</html>
